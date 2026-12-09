@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Không gian ôn luyện Tin học THPT: kiến thức, trắc nghiệm, đề thi thử và theo dõi tiến độ.">
+  <title>THPT Tin học | Ôn luyện thông minh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home"><span class="brand-mark">T<span>.</span></span><span>THPT <b>TIN HỌC</b><small>LEARN • PRACTICE • GROW</small></span></a>
+      <div class="side-label">KHÔNG GIAN HỌC TẬP</div>
+      <nav class="nav">
+        <a class="nav-link active" href="#home" data-page="home"><span>⌂</span> Tổng quan</a>
+        <a class="nav-link" href="#topics" data-page="topics"><span>▤</span> Chuyên đề kiến thức</a>
+        <a class="nav-link" href="#practice" data-page="practice"><span>✎</span> Luyện tập trắc nghiệm</a>
+        <a class="nav-link" href="#exam" data-page="exam"><span>◷</span> Thi thử</a>
+        <a class="nav-link" href="#flashcards" data-page="flashcards"><span>▣</span> Thẻ ghi nhớ</a>
+        <a class="nav-link" href="#notes" data-page="notes"><span>☷</span> Sổ tay cá nhân</a>
+        <a class="nav-link" href="#playground" data-page="playground"><span>⌘</span> Góc thực hành web</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="mini-card"><span class="mini-icon">✦</span><b>Kiên trì mỗi ngày</b><p>Học một chút hôm nay, tự tin hơn ngày mai.</p></div>
+        <a class="contact-mini" href="#contact">✉ Thông tin liên hệ</a>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Mở menu">☰</button>
+        <div class="breadcrumb">Không gian học tập <span>/</span> <b id="crumb">Tổng quan</b></div>
+        <div class="top-actions"><span class="live-dot"></span><span class="today" id="today"></span><button class="avatar" title="Hồ sơ">H</button></div>
+      </header>
+
+      <section class="page active" id="page-home">
+        <div class="welcome">
+          <div><div class="eyebrow">THPT TIN HỌC • YOUR STUDY SPACE</div><h1>Chào mừng bạn đến với<br><span>hành trình chinh phục Tin học.</span></h1><p>Hệ thống hóa kiến thức, luyện tập có mục tiêu và theo dõi sự tiến bộ của bạn.</p><div class="welcome-actions"><a class="btn primary" href="#practice">Bắt đầu luyện tập <span>→</span></a><a class="btn ghost" href="#topics">Khám phá kiến thức</a></div></div>
+          <div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="code-window"><div class="window-head"><i></i><i></i><i></i><span>your_progress.js</span></div><div class="code-lines"><p><em>const</em> goal = <strong>"THPT"</strong>;</p><p><em>let</em> practice = <b>0</b>;</p><p><em>while</em> (practice < <b>goal</b>) {</p><p class="indent">learn();</p><p class="indent">practice++;</p><p>}</p><p class="success">// Keep moving forward ✦</p></div></div><div class="floating-chip">✦ Learning mode</div></div>
+        </div>
+        <div class="section-heading"><div><div class="eyebrow">YOUR OVERVIEW</div><h2>Tổng quan học tập</h2></div><span class="muted">Dữ liệu được lưu trên thiết bị này</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Chủ đề đã xem</span><span class="stat-icon purple">▤</span></div><strong id="topicsCount">0</strong><small>Chuyên đề đã mở</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Câu đã luyện</span><span class="stat-icon blue">✎</span></div><strong id="answeredCount">0</strong><small>Tổng lượt trả lời</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Độ chính xác</span><span class="stat-icon green">◎</span></div><strong id="accuracy">—</strong><small>Dựa trên câu đã làm</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Thời gian học</span><span class="stat-icon orange">◷</span></div><strong id="studyTime">0 phút</strong><small>Thời gian trên trang</small></article>
+        </div>
+        <div class="home-grid">
+          <article class="panel">
+            <div class="panel-head"><div><div class="eyebrow">CONTINUE LEARNING</div><h3>Tiếp tục học tập</h3></div><a href="#topics" class="text-link">Tất cả chủ đề →</a></div>
+            <div class="continue-list">
+              <a class="continue-item" href="#topics"><span class="topic-symbol violet">01</span><span><b>Tư duy thuật toán</b><small>Thuật toán • Biểu diễn • Độ phức tạp</small></span><span class="arrow">→</span></a>
+              <a class="continue-item" href="#topics"><span class="topic-symbol cyan">02</span><span><b>Lập trình và dữ liệu</b><small>Biến • Cấu trúc điều khiển • Mảng</small></span><span class="arrow">→</span></a>
+              <a class="continue-item" href="#topics"><span class="topic-symbol amber">03</span><span><b>Ứng dụng Tin học</b><small>HTML • CSS • JavaScript • An toàn số</small></span><span class="arrow">→</span></a>
+            </div>
+          </article>
+          <article class="panel goal-panel"><div class="eyebrow">DAILY MOTIVATION</div><h3>Mỗi ngày tiến bộ<br>một chút.</h3><p>Chọn một chuyên đề, hoàn thành vài câu hỏi và ghi lại điều bạn vừa học được.</p><div class="goal-line"><span>Tiến độ luyện tập</span><b id="goalPercent">0%</b></div><div class="progress"><span id="goalBar"></span></div><a class="btn dark" href="#practice">Làm một bài ngắn →</a></article>
+        </div>
+        <div class="section-heading lower"><div><div class="eyebrow">QUICK ACCESS</div><h2>Lối tắt tiện ích</h2></div></div>
+        <div class="quick-grid">
+          <a href="#exam" class="quick-card"><span>◷</span><b>Thi thử có tính giờ</b><small>Làm bài theo thời gian</small></a>
+          <a href="#flashcards" class="quick-card"><span>▣</span><b>Ôn tập nhanh</b><small>Ghi nhớ khái niệm</small></a>
+          <a href="#notes" class="quick-card"><span>☷</span><b>Sổ tay cá nhân</b><small>Lưu kiến thức quan trọng</small></a>
+          <a href="#playground" class="quick-card"><span>⌘</span><b>Thực hành HTML</b><small>Viết và xem kết quả</small></a>
+        </div>
+      </section>
+
+      <section class="page" id="page-topics">
+        <div class="page-intro"><div class="eyebrow">KNOWLEDGE LIBRARY</div><h1>Chuyên đề kiến thức</h1><p>Ôn tập theo nhóm nội dung. Chọn một thẻ để xem tóm tắt và các ý cần nhớ.</p></div>
+        <div class="filter-row"><input id="topicSearch" class="search-input" placeholder="⌕  Tìm kiếm chuyên đề..." aria-label="Tìm chuyên đề"><span class="muted">Nội dung tham khảo, cần đối chiếu đề cương chính thức</span></div>
+        <article class="panel lesson-video">
+          <div class="video-copy"><span class="pill">VIDEO BÀI GIẢNG</span><h2>Video học tập đề xuất</h2><p class="muted">Xem video trực tiếp tại đây để kết hợp bài giảng với nội dung ôn tập.</p></div>
+          <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/JAlNXyfe-p4" title="Video bài giảng Tin học trên YouTube" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+          <a class="video-external" href="https://www.youtube.com/watch?v=JAlNXyfe-p4&t=1168s" target="_blank" rel="noopener noreferrer">Mở video trên YouTube ↗</a>
+        </article>
+        <div class="topic-grid" id="topicGrid"></div>
+        <div class="panel topic-detail hidden" id="topicDetail"><button class="back-link" id="closeTopic">← Quay lại danh sách</button><div id="topicContent"></div></div>
+      </section>
+
+      <section class="page" id="page-practice">
+        <div class="page-intro"><div class="eyebrow">PRACTICE ARENA</div><h1>Luyện tập trắc nghiệm</h1><p>Chọn đáp án, nhận phản hồi ngay và xem giải thích sau mỗi câu.</p></div>
+        <div class="practice-layout"><div class="panel quiz-panel"><div class="quiz-top"><span class="pill">BỘ CÂU HỎI CƠ BẢN</span><span id="qNumber" class="muted">Câu 1 / 8</span></div><div class="progress quiz-progress"><span id="quizBar"></span></div><div id="questionArea"></div><div class="quiz-footer"><button class="btn ghost" id="prevQ">← Câu trước</button><button class="btn primary" id="nextQ">Câu tiếp theo →</button></div></div><aside class="panel quiz-aside"><div class="eyebrow">YOUR RESULT</div><h3>Kết quả luyện tập</h3><div class="result-ring" id="resultRing"><div><b id="scoreNow">0/8</b><small>đúng</small></div></div><div class="result-legend"><span><i class="legend-dot green-bg"></i> Đúng: <b id="rightNum">0</b></span><span><i class="legend-dot red-bg"></i> Sai: <b id="wrongNum">0</b></span></div><button class="btn dark full" id="resetQuiz">Làm lại từ đầu</button></aside></div>
+      </section>
+
+      <section class="page" id="page-exam">
+        <div class="page-intro"><div class="eyebrow">MOCK EXAM</div><h1>Phòng thi thử</h1><p>Mô phỏng phiên làm bài có giới hạn thời gian. Bạn có thể nộp bài trước khi hết giờ.</p></div>
+        <div class="exam-layout"><div class="panel exam-main"><div class="exam-heading"><div><span class="pill">ĐỀ LUYỆN TẬP • 10 CÂU</span><h2>Kiểm tra kiến thức tổng hợp</h2><p class="muted">Thời gian gợi ý: 15 phút • Mỗi câu 1 điểm</p></div><div class="timer" id="timer">15:00</div></div><div id="examQuestions" class="exam-questions"><div class="exam-placeholder"><span>◷</span><h3>Sẵn sàng thử sức?</h3><p>Nhấn bắt đầu để tạo phiên thi thử và kích hoạt đồng hồ.</p><button class="btn primary" id="startExam">Bắt đầu thi thử →</button></div></div><div id="examResult" class="exam-result hidden"></div></div><aside class="panel exam-side"><h3>Hướng dẫn làm bài</h3><ul class="guide-list"><li>Đọc kỹ câu hỏi trước khi chọn đáp án.</li><li>Có thể thay đổi lựa chọn trước khi nộp.</li><li>Đồng hồ sẽ tự kết thúc khi hết giờ.</li><li>Kết quả chỉ mang tính luyện tập.</li></ul><div class="notice">Lưu ý: Bộ câu hỏi mẫu dùng để minh họa chức năng, không phải đề thi chính thức.</div></aside></div>
+      </section>
+
+      <section class="page" id="page-flashcards">
+        <div class="page-intro"><div class="eyebrow">SMART REVISION</div><h1>Thẻ ghi nhớ</h1><p>Nhấn vào thẻ để lật mặt sau. Tự kiểm tra khả năng ghi nhớ các khái niệm.</p></div>
+        <div class="flash-wrap"><div class="flash-meta"><span class="pill">FLASHCARDS</span><span id="flashCount" class="muted">01 / 08</span></div><button class="flashcard" id="flashcard"><span class="flash-label">KHÁI NIỆM</span><strong id="flashText">Thuật toán là gì?</strong><small id="flashHint">Nhấn để xem đáp án ↻</small></button><div class="flash-controls"><button class="btn ghost" id="flashPrev">← Trước</button><button class="btn primary" id="flipFlash">Lật thẻ ↻</button><button class="btn ghost" id="flashNext">Tiếp →</button></div><div class="flash-dots" id="flashDots"></div></div>
+      </section>
+
+      <section class="page" id="page-notes">
+        <div class="page-intro"><div class="eyebrow">PERSONAL KNOWLEDGE BASE</div><h1>Sổ tay cá nhân</h1><p>Ghi chú công thức, cú pháp và những lỗi thường gặp. Dữ liệu lưu trong trình duyệt.</p></div>
+        <div class="notes-layout"><div class="panel note-editor"><label for="noteTitle">Tiêu đề ghi chú</label><input id="noteTitle" class="field" placeholder="Ví dụ: Cấu trúc vòng lặp for"><label for="noteBody">Nội dung</label><textarea id="noteBody" class="field textarea" placeholder="Viết kiến thức bạn muốn lưu..."></textarea><button class="btn primary" id="saveNote">＋ Lưu ghi chú</button></div><div class="panel notes-list-panel"><div class="panel-head"><h3>Ghi chú đã lưu</h3><span class="pill" id="noteCount">0 ghi chú</span></div><div id="notesList" class="notes-list"><div class="empty-state">Chưa có ghi chú nào. Hãy tạo ghi chú đầu tiên!</div></div></div></div>
+      </section>
+
+      <section class="page" id="page-playground">
+        <div class="page-intro"><div class="eyebrow">WEB PLAYGROUND</div><h1>Góc thực hành HTML, CSS & JS</h1><p>Viết thử mã nguồn và xem bản xem trước ngay trong trang. Không cần cài đặt phần mềm.</p></div>
+        <div class="playground panel"><div class="editor-toolbar"><div><span class="editor-dot"></span><b>index.html</b></div><button class="btn primary small" id="runCode">▶ Chạy thử</button></div><textarea id="codeEditor" spellcheck="false" class="code-editor" aria-label="Trình soạn thảo HTML"></textarea><div class="preview-head"><b>LIVE PREVIEW</b><span class="muted">Kết quả hiển thị bên dưới</span></div><iframe id="preview" title="Xem trước trang web" sandbox="allow-scripts"></iframe></div>
+      </section>
+
+      <section class="page" id="page-contact">
+        <div class="page-intro"><div class="eyebrow">GET IN TOUCH</div><h1>Thông tin liên hệ</h1><p>Thông tin người xây dựng và phát triển không gian học tập này.</p></div>
+        <div class="contact-card panel"><div class="contact-avatar">NH</div><div class="eyebrow">WEBSITE CREATOR</div><h2>Nguyễn Đức Hiếu</h2><p class="muted">Người xây dựng website hỗ trợ ôn luyện Tin học THPT</p><div class="contact-detail"><span>☎</span><div><small>Số điện thoại</small><a href="tel:0785877578">0785 877 578</a></div></div><div class="contact-detail"><span>✉</span><div><small>Liên hệ</small><p>Vui lòng gọi điện để trao đổi trực tiếp.</p></div></div><div class="notice privacy-notice">Lưu ý: Nếu website được đăng công khai trên Internet, hãy cân nhắc dùng email hoặc số điện thoại công việc thay vì số cá nhân để hạn chế cuộc gọi và tin nhắn không mong muốn.</div></div>
+      </section>
+
+      <footer class="footer"><span>© 2026 THPT Tin học. Được xây dựng cho hành trình học tập.</span><a href="#contact">Nguyễn Đức Hiếu · Liên hệ</a></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
