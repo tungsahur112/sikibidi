@@ -20,6 +20,7 @@
         <a class="nav-link active" href="#home" data-page="home"><span>⌂</span> Tổng quan</a>
         <a class="nav-link" href="#topics" data-page="topics"><span>▤</span> Chuyên đề kiến thức</a>
         <a class="nav-link" href="#practice" data-page="practice"><span>✎</span> Luyện tập trắc nghiệm</a>
+        <a class="nav-link" href="#grade11" data-page="grade11"><span>11</span> Bài tập Tin học 11</a>
         <a class="nav-link" href="#exam" data-page="exam"><span>◷</span> Thi thử</a>
         <a class="nav-link" href="#flashcards" data-page="flashcards"><span>▣</span> Thẻ ghi nhớ</a>
         <a class="nav-link" href="#notes" data-page="notes"><span>☷</span> Sổ tay cá nhân</a>
@@ -84,7 +85,13 @@
 
       <section class="page" id="page-practice">
         <div class="page-intro"><div class="eyebrow">PRACTICE ARENA</div><h1>Luyện tập trắc nghiệm</h1><p>Chọn đáp án, nhận phản hồi ngay và xem giải thích sau mỗi câu.</p></div>
-        <div class="practice-layout"><div class="panel quiz-panel"><div class="quiz-top"><span class="pill">BỘ CÂU HỎI CƠ BẢN</span><span id="qNumber" class="muted">Câu 1 / 8</span></div><div class="progress quiz-progress"><span id="quizBar"></span></div><div id="questionArea"></div><div class="quiz-footer"><button class="btn ghost" id="prevQ">← Câu trước</button><button class="btn primary" id="nextQ">Câu tiếp theo →</button></div></div><aside class="panel quiz-aside"><div class="eyebrow">YOUR RESULT</div><h3>Kết quả luyện tập</h3><div class="result-ring" id="resultRing"><div><b id="scoreNow">0/8</b><small>đúng</small></div></div><div class="result-legend"><span><i class="legend-dot green-bg"></i> Đúng: <b id="rightNum">0</b></span><span><i class="legend-dot red-bg"></i> Sai: <b id="wrongNum">0</b></span></div><button class="btn dark full" id="resetQuiz">Làm lại từ đầu</button></aside></div>
+        <div class="practice-layout"><div class="panel quiz-panel"><div class="quiz-top"><span class="pill">NGÂN HÀNG 68 CÂU HỎI</span><span id="qNumber" class="muted">Câu 1 / 68</span></div><div class="progress quiz-progress"><span id="quizBar"></span></div><div id="questionArea"></div><div class="quiz-footer"><button class="btn ghost" id="prevQ">← Câu trước</button><button class="btn primary" id="nextQ">Câu tiếp theo →</button></div></div><aside class="panel quiz-aside"><div class="eyebrow">YOUR RESULT</div><h3>Kết quả luyện tập</h3><div class="result-ring" id="resultRing"><div><b id="scoreNow">0/68</b><small>đúng</small></div></div><div class="result-legend"><span><i class="legend-dot green-bg"></i> Đúng: <b id="rightNum">0</b></span><span><i class="legend-dot red-bg"></i> Sai: <b id="wrongNum">0</b></span></div><button class="btn dark full" id="resetQuiz">Làm lại từ đầu</button></aside></div>
+      </section>
+
+      <section class="page" id="page-grade11">
+        <div class="page-intro"><div class="eyebrow">GRADE 11 • PRACTICE LAB</div><h1>20 bài thực hành Tin học lớp 11</h1><p>Bài tập Python từ cơ bản đến vận dụng. Mỗi bài có yêu cầu, ví dụ và lời giải tham khảo để tự đối chiếu.</p></div>
+        <div class="filter-row"><input id="exerciseSearch" class="search-input" placeholder="⌕  Tìm bài tập..." aria-label="Tìm bài tập"><span class="muted">20 bài • Python</span></div>
+        <div class="exercise-grid" id="exerciseGrid"></div>
       </section>
 
       <section class="page" id="page-exam">
